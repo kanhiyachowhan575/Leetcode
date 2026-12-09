@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0070-climbing-stairs](https://github.com/kanhiyachowhan575/Leetcode/tree/master/0070-climbing-stairs) |
 | [0509-fibonacci-number](https://github.com/kanhiyachowhan575/Leetcode/tree/master/0509-fibonacci-number) |
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/kanhiyachowhan575/Leetcode/tree/master/1523-count-odd-numbers-in-an-interval-range) |
+| [1627-graph-connectivity-with-threshold](https://github.com/kanhiyachowhan575/Leetcode/tree/master/1627-graph-connectivity-with-threshold) |
 | [1925-count-square-sum-triples](https://github.com/kanhiyachowhan575/Leetcode/tree/master/1925-count-square-sum-triples) |
 | [1952-three-divisors](https://github.com/kanhiyachowhan575/Leetcode/tree/master/1952-three-divisors) |
 ## Array
@@ -34,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1353-maximum-number-of-events-that-can-be-attended](https://github.com/kanhiyachowhan575/Leetcode/tree/master/1353-maximum-number-of-events-that-can-be-attended) |
 | [1472-design-browser-history](https://github.com/kanhiyachowhan575/Leetcode/tree/master/1472-design-browser-history) |
 | [1584-min-cost-to-connect-all-points](https://github.com/kanhiyachowhan575/Leetcode/tree/master/1584-min-cost-to-connect-all-points) |
+| [1627-graph-connectivity-with-threshold](https://github.com/kanhiyachowhan575/Leetcode/tree/master/1627-graph-connectivity-with-threshold) |
 | [1672-richest-customer-wealth](https://github.com/kanhiyachowhan575/Leetcode/tree/master/1672-richest-customer-wealth) |
 | [2073-time-needed-to-buy-tickets](https://github.com/kanhiyachowhan575/Leetcode/tree/master/2073-time-needed-to-buy-tickets) |
 | [3578-count-partitions-with-max-min-difference-at-most-k](https://github.com/kanhiyachowhan575/Leetcode/tree/master/3578-count-partitions-with-max-min-difference-at-most-k) |
@@ -250,6 +252,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/kanhiyachowhan575/Leetcode/tree/master/0200-number-of-islands) |
 | [0785-is-graph-bipartite](https://github.com/kanhiyachowhan575/Leetcode/tree/master/0785-is-graph-bipartite) |
 | [1584-min-cost-to-connect-all-points](https://github.com/kanhiyachowhan575/Leetcode/tree/master/1584-min-cost-to-connect-all-points) |
+| [1627-graph-connectivity-with-threshold](https://github.com/kanhiyachowhan575/Leetcode/tree/master/1627-graph-connectivity-with-threshold) |
 ## Graph Theory
 |  |
 | ------- |
@@ -291,6 +294,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Number Theory
 |  |
 | ------- |
+| [1627-graph-connectivity-with-threshold](https://github.com/kanhiyachowhan575/Leetcode/tree/master/1627-graph-connectivity-with-threshold) |
 | [1952-three-divisors](https://github.com/kanhiyachowhan575/Leetcode/tree/master/1952-three-divisors) |
 ## Prime Factorization
 |  |
