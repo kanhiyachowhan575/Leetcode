@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0509-fibonacci-number](https://github.com/kanhiyachowhan575/Leetcode/tree/master/0509-fibonacci-number) |
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/kanhiyachowhan575/Leetcode/tree/master/1523-count-odd-numbers-in-an-interval-range) |
 | [1925-count-square-sum-triples](https://github.com/kanhiyachowhan575/Leetcode/tree/master/1925-count-square-sum-triples) |
+| [1952-three-divisors](https://github.com/kanhiyachowhan575/Leetcode/tree/master/1952-three-divisors) |
 ## Array
 |  |
 | ------- |
@@ -88,6 +89,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1925-count-square-sum-triples](https://github.com/kanhiyachowhan575/Leetcode/tree/master/1925-count-square-sum-triples) |
+| [1952-three-divisors](https://github.com/kanhiyachowhan575/Leetcode/tree/master/1952-three-divisors) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -273,4 +275,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0785-is-graph-bipartite](https://github.com/kanhiyachowhan575/Leetcode/tree/master/0785-is-graph-bipartite) |
+## Number Theory
+|  |
+| ------- |
+| [1952-three-divisors](https://github.com/kanhiyachowhan575/Leetcode/tree/master/1952-three-divisors) |
+## Prime Factorization
+|  |
+| ------- |
+| [1952-three-divisors](https://github.com/kanhiyachowhan575/Leetcode/tree/master/1952-three-divisors) |
+## Sieve Theory
+|  |
+| ------- |
+| [1952-three-divisors](https://github.com/kanhiyachowhan575/Leetcode/tree/master/1952-three-divisors) |
 <!---LeetCode Topics End-->
