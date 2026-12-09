@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0322-coin-change](https://github.com/kanhiyachowhan575/Leetcode/tree/master/0322-coin-change) |
 | [0377-combination-sum-iv](https://github.com/kanhiyachowhan575/Leetcode/tree/master/0377-combination-sum-iv) |
 | [0739-daily-temperatures](https://github.com/kanhiyachowhan575/Leetcode/tree/master/0739-daily-temperatures) |
+| [0740-delete-and-earn](https://github.com/kanhiyachowhan575/Leetcode/tree/master/0740-delete-and-earn) |
 | [0746-min-cost-climbing-stairs](https://github.com/kanhiyachowhan575/Leetcode/tree/master/0746-min-cost-climbing-stairs) |
 | [0870-advantage-shuffle](https://github.com/kanhiyachowhan575/Leetcode/tree/master/0870-advantage-shuffle) |
 | [0994-rotting-oranges](https://github.com/kanhiyachowhan575/Leetcode/tree/master/0994-rotting-oranges) |
@@ -46,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0217-contains-duplicate](https://github.com/kanhiyachowhan575/Leetcode/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/kanhiyachowhan575/Leetcode/tree/master/0242-valid-anagram) |
+| [0740-delete-and-earn](https://github.com/kanhiyachowhan575/Leetcode/tree/master/0740-delete-and-earn) |
 | [1122-relative-sort-array](https://github.com/kanhiyachowhan575/Leetcode/tree/master/1122-relative-sort-array) |
 ## Sorting
 |  |
@@ -214,6 +216,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0322-coin-change](https://github.com/kanhiyachowhan575/Leetcode/tree/master/0322-coin-change) |
 | [0377-combination-sum-iv](https://github.com/kanhiyachowhan575/Leetcode/tree/master/0377-combination-sum-iv) |
 | [0509-fibonacci-number](https://github.com/kanhiyachowhan575/Leetcode/tree/master/0509-fibonacci-number) |
+| [0740-delete-and-earn](https://github.com/kanhiyachowhan575/Leetcode/tree/master/0740-delete-and-earn) |
 | [0746-min-cost-climbing-stairs](https://github.com/kanhiyachowhan575/Leetcode/tree/master/0746-min-cost-climbing-stairs) |
 | [3578-count-partitions-with-max-min-difference-at-most-k](https://github.com/kanhiyachowhan575/Leetcode/tree/master/3578-count-partitions-with-max-min-difference-at-most-k) |
 ## Prefix Sum
