@@ -157,6 +157,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/kanhiyachowhan575/Leetcode/tree/master/0020-valid-parentheses) |
+| [0072-edit-distance](https://github.com/kanhiyachowhan575/Leetcode/tree/master/0072-edit-distance) |
 | [0179-largest-number](https://github.com/kanhiyachowhan575/Leetcode/tree/master/0179-largest-number) |
 | [0242-valid-anagram](https://github.com/kanhiyachowhan575/Leetcode/tree/master/0242-valid-anagram) |
 ## Bubble Sort
@@ -200,6 +201,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/kanhiyachowhan575/Leetcode/tree/master/0070-climbing-stairs) |
+| [0072-edit-distance](https://github.com/kanhiyachowhan575/Leetcode/tree/master/0072-edit-distance) |
 | [0509-fibonacci-number](https://github.com/kanhiyachowhan575/Leetcode/tree/master/0509-fibonacci-number) |
 | [0746-min-cost-climbing-stairs](https://github.com/kanhiyachowhan575/Leetcode/tree/master/0746-min-cost-climbing-stairs) |
 | [3578-count-partitions-with-max-min-difference-at-most-k](https://github.com/kanhiyachowhan575/Leetcode/tree/master/3578-count-partitions-with-max-min-difference-at-most-k) |
