@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0239-sliding-window-maximum](https://github.com/kanhiyachowhan575/Leetcode/tree/master/0239-sliding-window-maximum) |
 | [0307-range-sum-query-mutable](https://github.com/kanhiyachowhan575/Leetcode/tree/master/0307-range-sum-query-mutable) |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/kanhiyachowhan575/Leetcode/tree/master/0315-count-of-smaller-numbers-after-self) |
+| [0322-coin-change](https://github.com/kanhiyachowhan575/Leetcode/tree/master/0322-coin-change) |
 | [0377-combination-sum-iv](https://github.com/kanhiyachowhan575/Leetcode/tree/master/0377-combination-sum-iv) |
 | [0739-daily-temperatures](https://github.com/kanhiyachowhan575/Leetcode/tree/master/0739-daily-temperatures) |
 | [0746-min-cost-climbing-stairs](https://github.com/kanhiyachowhan575/Leetcode/tree/master/0746-min-cost-climbing-stairs) |
@@ -210,6 +211,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0070-climbing-stairs](https://github.com/kanhiyachowhan575/Leetcode/tree/master/0070-climbing-stairs) |
 | [0072-edit-distance](https://github.com/kanhiyachowhan575/Leetcode/tree/master/0072-edit-distance) |
+| [0322-coin-change](https://github.com/kanhiyachowhan575/Leetcode/tree/master/0322-coin-change) |
 | [0377-combination-sum-iv](https://github.com/kanhiyachowhan575/Leetcode/tree/master/0377-combination-sum-iv) |
 | [0509-fibonacci-number](https://github.com/kanhiyachowhan575/Leetcode/tree/master/0509-fibonacci-number) |
 | [0746-min-cost-climbing-stairs](https://github.com/kanhiyachowhan575/Leetcode/tree/master/0746-min-cost-climbing-stairs) |
@@ -233,6 +235,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/kanhiyachowhan575/Leetcode/tree/master/0200-number-of-islands) |
+| [0322-coin-change](https://github.com/kanhiyachowhan575/Leetcode/tree/master/0322-coin-change) |
 | [0743-network-delay-time](https://github.com/kanhiyachowhan575/Leetcode/tree/master/0743-network-delay-time) |
 | [0785-is-graph-bipartite](https://github.com/kanhiyachowhan575/Leetcode/tree/master/0785-is-graph-bipartite) |
 | [0994-rotting-oranges](https://github.com/kanhiyachowhan575/Leetcode/tree/master/0994-rotting-oranges) |
@@ -296,4 +299,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0307-range-sum-query-mutable](https://github.com/kanhiyachowhan575/Leetcode/tree/master/0307-range-sum-query-mutable) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/kanhiyachowhan575/Leetcode/tree/master/0322-coin-change) |
+## Complete Knapsack
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/kanhiyachowhan575/Leetcode/tree/master/0322-coin-change) |
 <!---LeetCode Topics End-->
